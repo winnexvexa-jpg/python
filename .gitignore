@@ -18,5 +18,7 @@ ENV/
 dist/
 build/
 *.egg-info/
+python.zip
+*.zip
 
 *.log

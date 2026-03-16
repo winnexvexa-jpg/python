@@ -1,0 +1,57 @@
+==> by using binaries languague :- (0 and 1) by using this we will conver
+the humanlevel languague to machine level languague(alternate names low and high)
+What is Python:-  It is High level programming languague ,interpreted languague 
+for general-purpose programming with dynamic typing...!
+
+why we used :- simple code, readable code, easy for web development, data science,automation..
+==> it is created by guido van rossum in 1991....
+==> present version of python is 3...
+
+
+Variables In python:- is used to store the data .its a named memory location 
+syntax: referancevariable name = value; 
+   eg:- a = 10
+
+python is a interpreted Languague,
+interpreted  Languague:- execute the code line by line
+compile languague:- execute every code at a time
+
+
+Reinitializion:- replace the original value with another/duplicate..
+
+
+enviromental Variables:- we need to set this venv in python to create exact area for the python
+,then it will behave properly..
+
+
+DATATYPES IN PYTHON:- 
+used to store the particular value in based on types
+==> types:- 
+1)primitive :- (number,int,float,none,string,boolean)
+2)non-primitive :- (list,tuples,dict,set)
+
+primitive 
+int -> whole number (5,-34, 100000)
+float -> decimal number (floating values ) numbers divided by .(dot) 
+         (-3.905, 608.90 ,-0.0001,2.0 etccc)
+bool -> true or false
+str :- text ,which is stores in quotes "",'' (eg:- " hello" ,"2029,-04,13)
+none :- no value (zero)
+
+non-primitive
+list :- ordered list,changeable ollections [1,"python",8.90]
+tuple - ordered,unchangable collection :(10,""swetha",true)
+set :- unordered, unique item ,(1,2,3,"sql)
+dict : - key-value pair ("name" : "swetha", "city" : "hyderabad")
+
+
+comments in python :- used to display some extra text but not going to distrub main code
+  synta : #python earning etcc.
+
+
+Type Conversion:- help convert the data from one datatype to another
+
+Operators:
+comparision: ==,!=,>,<,>=,<=
+logical: and,or,not
+arthmatic: +,-,%,/,*,--,++
